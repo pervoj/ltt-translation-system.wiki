@@ -6,4 +6,4 @@
 
 * **Translators of LTT Edit**
   * Václav Křížek (English)
-  * [Vojtěch Perník](https://github.com/pervoj/) (Czech)
+  * [Vojtěch Perník](https://github.com/pervoj/) (Czech/Slovak)
