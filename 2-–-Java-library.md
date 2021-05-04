@@ -1,4 +1,4 @@
-Using of the Java library is simple. First download jar file from my GitHub and link it as library to your project in your favourite IDE.
+Using of the Java library is simple. First download jar file from GitHub repo and link it as library to your project in your favourite IDE.
 
 Create instance of LTTGetter class. If you want to use default system language, write:
 
@@ -26,4 +26,4 @@ ltt.getText("translation code")
 
 This method returns you the text.
 
-Other useful methods are coming soon... :)
+Other useful methods are coming soon... :) Also Maven download method is coming soon.
