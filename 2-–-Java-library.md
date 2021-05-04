@@ -1,6 +1,6 @@
 Using of the Java library is simple. First download jar file from GitHub repo and link it as library to your project in your favourite IDE.
 
-Create instance of LTTGetter class. If you want to use default system language, write:
+Create instance of the `LTTGetter` class. If you want to use default system language, write:
 
 ```java
 LTTGetter ltt = new LTTGetter("path/to/your/ltt/directory");
